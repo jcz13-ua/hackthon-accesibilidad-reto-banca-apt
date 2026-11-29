@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="title desc">
+<title id="title">El recorrido de la app</title>
+<desc id="desc">Ocho pasos en línea: preferencias, importe, términos, revisión, resumen, móvil, firma y listo. Una barra azul avanza y va marcando cada paso.</desc>
+<style>
+  text{font-family:'Libre Franklin',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+  .in{opacity:0;animation:up .9s cubic-bezier(.22,1,.36,1) forwards}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important}
+  }
+  @keyframes kLine{0%{transform:scaleX(0)}78%,94%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+  .ln{transform-box:fill-box;transform-origin:left center;animation:kLine 12s linear infinite}
+  @keyframes kDot{0%{transform:translateX(0)}78%,100%{transform:translateX(1072px)}}
+  @keyframes kDotO{0%,2%{opacity:0}5%,78%{opacity:1}81%,100%{opacity:0}}
+  .dot{animation:kDot 12s linear infinite,kDotO 12s linear infinite}
+  @keyframes n0{0%,0.00%{fill:#ffffff;stroke:#8a8a8a}3.00%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t0{0%,0.00%{fill:#212121}3.00%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p0{0%,0.00%{transform:scale(1)}1.50%{transform:scale(1.18)}4.00%,100%{transform:scale(1)}}
+  .n0{animation:n0 12s ease-in-out infinite}.t0{animation:t0 12s ease-in-out infinite}
+  .p0{transform-box:fill-box;transform-origin:center;animation:p0 12s ease-out infinite}
+  @keyframes n1{0%,11.13%{fill:#ffffff;stroke:#8a8a8a}14.14%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t1{0%,11.13%{fill:#212121}14.14%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p1{0%,11.13%{transform:scale(1)}12.64%{transform:scale(1.18)}15.14%,100%{transform:scale(1)}}
+  .n1{animation:n1 12s ease-in-out infinite}.t1{animation:t1 12s ease-in-out infinite}
+  .p1{transform-box:fill-box;transform-origin:center;animation:p1 12s ease-out infinite}
+  @keyframes n2{0%,22.28%{fill:#ffffff;stroke:#8a8a8a}25.29%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t2{0%,22.28%{fill:#212121}25.29%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p2{0%,22.28%{transform:scale(1)}23.79%{transform:scale(1.18)}26.29%,100%{transform:scale(1)}}
+  .n2{animation:n2 12s ease-in-out infinite}.t2{animation:t2 12s ease-in-out infinite}
+  .p2{transform-box:fill-box;transform-origin:center;animation:p2 12s ease-out infinite}
+  @keyframes n3{0%,33.42%{fill:#ffffff;stroke:#8a8a8a}36.43%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t3{0%,33.42%{fill:#212121}36.43%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p3{0%,33.42%{transform:scale(1)}34.93%{transform:scale(1.18)}37.43%,100%{transform:scale(1)}}
+  .n3{animation:n3 12s ease-in-out infinite}.t3{animation:t3 12s ease-in-out infinite}
+  .p3{transform-box:fill-box;transform-origin:center;animation:p3 12s ease-out infinite}
+  @keyframes n4{0%,44.56%{fill:#ffffff;stroke:#8a8a8a}47.57%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t4{0%,44.56%{fill:#212121}47.57%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p4{0%,44.56%{transform:scale(1)}46.07%{transform:scale(1.18)}48.57%,100%{transform:scale(1)}}
+  .n4{animation:n4 12s ease-in-out infinite}.t4{animation:t4 12s ease-in-out infinite}
+  .p4{transform-box:fill-box;transform-origin:center;animation:p4 12s ease-out infinite}
+  @keyframes n5{0%,55.70%{fill:#ffffff;stroke:#8a8a8a}58.71%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t5{0%,55.70%{fill:#212121}58.71%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p5{0%,55.70%{transform:scale(1)}57.21%{transform:scale(1.18)}59.71%,100%{transform:scale(1)}}
+  .n5{animation:n5 12s ease-in-out infinite}.t5{animation:t5 12s ease-in-out infinite}
+  .p5{transform-box:fill-box;transform-origin:center;animation:p5 12s ease-out infinite}
+  @keyframes n6{0%,66.85%{fill:#ffffff;stroke:#8a8a8a}69.86%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t6{0%,66.85%{fill:#212121}69.86%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p6{0%,66.85%{transform:scale(1)}68.36%{transform:scale(1.18)}70.86%,100%{transform:scale(1)}}
+  .n6{animation:n6 12s ease-in-out infinite}.t6{animation:t6 12s ease-in-out infinite}
+  .p6{transform-box:fill-box;transform-origin:center;animation:p6 12s ease-out infinite}
+  @keyframes n7{0%,77.99%{fill:#ffffff;stroke:#8a8a8a}81.00%,94%{fill:#006dff;stroke:#006dff}100%{fill:#ffffff;stroke:#8a8a8a}}
+  @keyframes t7{0%,77.99%{fill:#212121}81.00%,94%{fill:#ffffff}100%{fill:#212121}}
+  @keyframes p7{0%,77.99%{transform:scale(1)}79.50%{transform:scale(1.18)}82.00%,100%{transform:scale(1)}}
+  .n7{animation:n7 12s ease-in-out infinite}.t7{animation:t7 12s ease-in-out infinite}
+  .p7{transform-box:fill-box;transform-origin:center;animation:p7 12s ease-out infinite}
+  
+</style>
+
+  <rect width="1280" height="300" rx="24" fill="#fafafa"/>
+  <rect x=".5" y=".5" width="1279" height="299" rx="23.5" fill="none" stroke="#e0e0e0"/>
+  <text x="64" y="58" font-size="13" font-weight="600" fill="#0a5fd6" letter-spacing=".5">EL RECORRIDO</text>
+  <text x="64" y="86" font-size="22" font-weight="600" fill="#212121">Una decisión por pantalla, de la elección a la firma</text>
+  <rect x="104" y="138" width="1072" height="4" rx="2" fill="#d6d6d6"/>
+  <rect x="104" y="138" width="1072" height="4" rx="2" fill="#006dff" class="ln"/>
+  <circle cx="104" cy="140" r="7" fill="#006dff" stroke="#fff" stroke-width="3" class="dot"/>
+  <g class="in" style="animation-delay:0.1s">
+      <g class="p0"><circle cx="104" cy="140" r="24" stroke-width="1.5" class="n0"/>
+      <text x="104" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t0">1</text></g>
+      <text x="104" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Preferencias</text>
+      <text x="104" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">Letra, voz y contraste</text>
+    </g><g class="in" style="animation-delay:0.18s">
+      <g class="p1"><circle cx="257.1428571428571" cy="140" r="24" stroke-width="1.5" class="n1"/>
+      <text x="257.1428571428571" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t1">2</text></g>
+      <text x="257.1428571428571" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Importe</text>
+      <text x="257.1428571428571" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">1.000 a 20.000 €</text>
+    </g><g class="in" style="animation-delay:0.26s">
+      <g class="p2"><circle cx="410.2857142857143" cy="140" r="24" stroke-width="1.5" class="n2"/>
+      <text x="410.2857142857143" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t2">3</text></g>
+      <text x="410.2857142857143" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Términos</text>
+      <text x="410.2857142857143" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">Entiendo y confirmo</text>
+    </g><g class="in" style="animation-delay:0.33999999999999997s">
+      <g class="p3"><circle cx="563.4285714285714" cy="140" r="24" stroke-width="1.5" class="n3"/>
+      <text x="563.4285714285714" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t3">4</text></g>
+      <text x="563.4285714285714" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Revisión</text>
+      <text x="563.4285714285714" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">Nada queda pendiente</text>
+    </g><g class="in" style="animation-delay:0.42000000000000004s">
+      <g class="p4"><circle cx="716.5714285714286" cy="140" r="24" stroke-width="1.5" class="n4"/>
+      <text x="716.5714285714286" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t4">5</text></g>
+      <text x="716.5714285714286" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Resumen</text>
+      <text x="716.5714285714286" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">Lenguaje claro + INE</text>
+    </g><g class="in" style="animation-delay:0.5s">
+      <g class="p5"><circle cx="869.7142857142857" cy="140" r="24" stroke-width="1.5" class="n5"/>
+      <text x="869.7142857142857" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t5">6</text></g>
+      <text x="869.7142857142857" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Móvil</text>
+      <text x="869.7142857142857" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">NaviLens o enlace</text>
+    </g><g class="in" style="animation-delay:0.58s">
+      <g class="p6"><circle cx="1022.8571428571429" cy="140" r="24" stroke-width="1.5" class="n6"/>
+      <text x="1022.8571428571429" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t6">7</text></g>
+      <text x="1022.8571428571429" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Firma</text>
+      <text x="1022.8571428571429" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">Código, sin tiempo</text>
+    </g><g class="in" style="animation-delay:0.66s">
+      <g class="p7"><circle cx="1176" cy="140" r="24" stroke-width="1.5" class="n7"/>
+      <text x="1176" y="146" font-size="17" font-weight="600" text-anchor="middle" class="t7">8</text></g>
+      <text x="1176" y="200" font-size="17" font-weight="600" text-anchor="middle" fill="#212121">Listo</text>
+      <text x="1176" y="222" font-size="13.5" text-anchor="middle" fill="#5c5c5c">14 días para desistir</text>
+    </g>
+</svg>

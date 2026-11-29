@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="title desc">
+<title id="title">Préstamo accesible</title>
+<desc id="desc">Banner del proyecto. A la izquierda, el nombre y lo que hace. A la derecha, una pantalla de la app que alterna entre el modo estándar y el contraste alto, con el foco de teclado moviéndose entre los botones.</desc>
+<style>
+  text{font-family:'Libre Franklin',-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+  .in{opacity:0;animation:up .9s cubic-bezier(.22,1,.36,1) forwards}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0s!important;animation-delay:0s!important;animation-iteration-count:1!important}
+  }
+  .cyc{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+  @keyframes kBg{0%,44%{fill:#ffffff}50%,94%{fill:#000000}100%{fill:#ffffff}}
+  @keyframes kBorder{0%,44%{stroke:#e0e0e0}50%,94%{stroke:#ffe600}100%{stroke:#e0e0e0}}
+  @keyframes kInk{0%,44%{fill:#212121}50%,94%{fill:#ffe600}100%{fill:#212121}}
+  @keyframes kMuted{0%,44%{fill:#5c5c5c}50%,94%{fill:#ffffff}100%{fill:#5c5c5c}}
+  @keyframes kBlock{0%,44%{fill:#fafafa}50%,94%{fill:#111111}100%{fill:#fafafa}}
+  @keyframes kSoft{0%,44%{fill:#e6f0ff}50%,94%{fill:#262600}100%{fill:#e6f0ff}}
+  @keyframes kAccent{0%,44%{fill:#0a5fd6}50%,94%{fill:#ffe600}100%{fill:#0a5fd6}}
+  @keyframes kBtn{0%,44%{fill:#006dff}50%,94%{fill:#ffe600}100%{fill:#006dff}}
+  @keyframes kBtnFg{0%,44%{fill:#ffffff}50%,94%{fill:#000000}100%{fill:#ffffff}}
+  @keyframes kLine{0%,44%{stroke:#8a8a8a}50%,94%{stroke:#ffe600}100%{stroke:#8a8a8a}}
+  @keyframes kHair{0%,44%{stroke:#e0e0e0}50%,94%{stroke:#ffe600}100%{stroke:#e0e0e0}}
+  @keyframes kBar{0%,44%{fill:#d6d6d6}50%,94%{fill:#555}100%{fill:#d6d6d6}}
+  @keyframes kRing{0%,44%{stroke:#ffffff}50%,94%{stroke:#000000}100%{stroke:#ffffff}}
+  @keyframes kPillBg{0%,44%{fill:#ffffff}50%,94%{fill:#ffe600}100%{fill:#ffffff}}
+  @keyframes kPillFg{0%,44%{fill:#212121}50%,94%{fill:#000000}100%{fill:#212121}}
+  @keyframes kBtnFgS{0%,44%{stroke:#ffffff}50%,94%{stroke:#000000}100%{stroke:#ffffff}}
+  .bg{animation-name:kBg}.border{animation-name:kBorder}.ink{animation-name:kInk}.muted{animation-name:kMuted}
+  .block{animation-name:kBlock}.soft{animation-name:kSoft}.accent{animation-name:kAccent}.btn{animation-name:kBtn}
+  .btnfg{animation-name:kBtnFg}.lin{animation-name:kLine}.hl{animation-name:kHair}.bar{animation-name:kBar}
+  .ring{animation-name:kRing}.pillbg{animation-name:kPillBg}.pillfg{animation-name:kPillFg}
+
+  /* barra de pasos: el tramo actual se llena */
+  @keyframes kFill{0%,8%{transform:scaleX(0)}30%,100%{transform:scaleX(1)}}
+  .fill{transform-box:fill-box;transform-origin:left center;animation:kFill 14s cubic-bezier(.22,1,.36,1) infinite}
+  @keyframes kFillC{0%,44%{fill:#006dff}50%,94%{fill:#ffe600}100%{fill:#006dff}}
+  .fillc{animation:kFillC 14s ease-in-out infinite}
+
+  /* pulsación de "Confirmo" y marca confirmada */
+  @keyframes kPress{0%,24%{transform:scale(1)}26%{transform:scale(.96)}29%,100%{transform:scale(1)}}
+  .press{transform-box:fill-box;transform-origin:center;animation:kPress 14s ease-in-out infinite}
+  @keyframes kMark{0%,26%{opacity:0;transform:scale(.4)}31%,96%{opacity:1;transform:scale(1)}100%{opacity:0}}
+  .mk{transform-box:fill-box;transform-origin:center;animation:kMark 14s cubic-bezier(.22,1,.36,1) infinite}
+  @keyframes kDraw{0%,28%{stroke-dashoffset:24}34%,96%{stroke-dashoffset:0}100%{stroke-dashoffset:24}}
+  .draw{stroke-dasharray:24;animation:kDraw 14s cubic-bezier(.22,1,.36,1) infinite}
+
+  /* foco de teclado: primero en Confirmo, luego en Contraste alto */
+  @keyframes kF1{0%,12%{opacity:0}15%,30%{opacity:1}33%,100%{opacity:0}}
+  @keyframes kF2{0%,36%{opacity:0}39%,52%{opacity:1}55%,100%{opacity:0}}
+  @keyframes kFc{0%,44%{stroke:#003b8e}50%,94%{stroke:#00e5ff}100%{stroke:#003b8e}}
+  .f1{animation:kF1 14s linear infinite,kFc 14s ease-in-out infinite}
+  .f2{animation:kF2 14s linear infinite,kFc 14s ease-in-out infinite}
+
+  /* onda de voz */
+  @keyframes kWave{0%,100%{transform:scaleY(.35)}50%{transform:scaleY(1)}}
+  .wv{transform-box:fill-box;transform-origin:center;animation:kWave 1.1s ease-in-out infinite}
+
+  /* aros de fondo */
+  @keyframes kSpin{to{transform:rotate(360deg)}}
+  .spin{transform-box:fill-box;transform-origin:center;animation:kSpin 60s linear infinite}
+  @keyframes kFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  .float{animation:kFloat 7s ease-in-out infinite}
+
+  /* cifras */
+  @keyframes kCount{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  
+</style>
+
+  <rect width="1280" height="480" rx="24" fill="#fafafa"/>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#e0e0e0"/></pattern>
+    <clipPath id="clip"><rect width="1280" height="480" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect x="700" width="580" height="480" fill="url(#dots)" opacity=".9"/>
+    <g class="spin" style="transform-origin:996px 240px"><g fill="none" stroke="#006dff" stroke-opacity=".10" stroke-width="40">
+      <circle cx="900" cy="240" r="190"/><circle cx="1092" cy="240" r="190"/></g></g>
+  </g>
+  <rect x=".5" y=".5" width="1279" height="479" rx="23.5" fill="none" stroke="#e0e0e0"/>
+
+  <g class="in" style="animation-delay:0s">
+    <rect x="64" y="56" width="452" height="32" rx="16" fill="#e6f0ff"/>
+    <circle cx="82" cy="72" r="4" fill="#006dff"/>
+    <text x="94" y="77" font-size="14" font-weight="500" fill="#0a5fd6">Hackathon de Tecnologías Accesibles · Reto Banca × NaviLens</text>
+  </g>
+  <g class="in" style="animation-delay:0.15s">
+    <g transform="translate(64 130) scale(1.1666666666666667)"><circle cx="24" cy="24" r="23" fill="#006dff" class=""/><g fill="none" stroke="#ffffff" stroke-width="4.5" class=""><circle cx="18" cy="24" r="9"/><circle cx="30" cy="24" r="9"/></g></g>
+    <text x="136" y="178" font-size="58" font-weight="600" fill="#212121" letter-spacing="-1">Préstamo accesible</text>
+  </g>
+  <g class="in" style="animation-delay:0.4s">
+    <text x="64" y="228" font-size="21" fill="#5c5c5c">Un préstamo personal de principio a fin, sin pedir ayuda:</text>
+    <text x="64" y="258" font-size="21" fill="#5c5c5c">con lector de pantalla, letra grande, voz o contraste alto.</text>
+  </g>
+  <g class="in" style="animation-delay:0.7s"><rect x="64" y="292" width="138.6" height="36" rx="18" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/><circle cx="82" cy="310" r="4" fill="#006dff"/><text x="94" y="315.5" font-size="15" font-weight="500" fill="#212121">WCAG 2.2 AA</text></g><g class="in" style="animation-delay:0.82s"><rect x="212.6" y="292" width="130" height="36" rx="18" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/><circle cx="230.6" cy="310" r="4" fill="#006dff"/><text x="242.6" y="315.5" font-size="15" font-weight="500" fill="#212121">EN 301 549</text></g><g class="in" style="animation-delay:0.94s"><rect x="352.6" y="292" width="138.6" height="36" rx="18" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/><circle cx="370.6" cy="310" r="4" fill="#006dff"/><text x="382.6" y="315.5" font-size="15" font-weight="500" fill="#212121">Ley 11/2023</text></g><g class="in" style="animation-delay:1.06s"><rect x="501.20000000000005" y="292" width="121.39999999999999" height="36" rx="18" fill="#ffffff" stroke="#8a8a8a" stroke-width="1"/><circle cx="519.2" cy="310" r="4" fill="#006dff"/><text x="531.2" y="315.5" font-size="15" font-weight="500" fill="#212121">Sin build</text></g>
+  <g class="in" style="animation-delay:1.2s">
+      <text x="64" y="402" font-size="44" font-weight="600" fill="#006dff">7</text>
+      <text x="102" y="384" font-size="14" fill="#212121" font-weight="500">términos que confirmas</text>
+      <text x="102" y="403" font-size="14" fill="#5c5c5c">antes de firmar</text>
+    </g><line x1="264" y1="368" x2="264" y2="410" stroke="#e0e0e0" class="in" style="animation-delay:1.2s"/><g class="in" style="animation-delay:1.3499999999999999s">
+      <text x="282" y="402" font-size="44" font-weight="600" fill="#006dff">2</text>
+      <text x="320" y="384" font-size="14" fill="#212121" font-weight="500">pasos por término:</text>
+      <text x="320" y="403" font-size="14" fill="#5c5c5c">lo entiendo · confirmo</text>
+    </g><line x1="482" y1="368" x2="482" y2="410" stroke="#e0e0e0" class="in" style="animation-delay:1.2s"/><g class="in" style="animation-delay:1.5s">
+      <text x="500" y="402" font-size="44" font-weight="600" fill="#006dff">0</text>
+      <text x="538" y="384" font-size="14" fill="#212121" font-weight="500">datos de salud</text>
+      <text x="538" y="403" font-size="14" fill="#5c5c5c">ni de discapacidad</text>
+    </g>
+  
+  <g class="in" style="animation-delay:0.3s"><g class="float">
+    <rect x="776" y="40" width="440" height="400" rx="20" stroke-width="1.5" style="animation:kBg 14s ease-in-out infinite,kBorder 14s ease-in-out infinite"/>
+    <!-- cabecera -->
+    <g transform="translate(792 56) scale(.6667)"><circle cx="24" cy="24" r="23" style="animation:kInk 14s ease-in-out infinite"/><g fill="none" stroke-width="4.5" style="animation:kRing 14s ease-in-out infinite"><circle cx="18" cy="24" r="9"/><circle cx="30" cy="24" r="9"/></g></g>
+    <text x="834" y="69" font-size="15" font-weight="600" style="animation:kInk 14s ease-in-out infinite">Banco Ejemplo</text>
+    <text x="834" y="86" font-size="12" style="animation:kMuted 14s ease-in-out infinite">Préstamos</text>
+    <rect x="968" y="57" width="64" height="30" rx="15" stroke-width="1" style="animation:kBg 14s ease-in-out infinite,kLine 14s ease-in-out infinite"/><text x="1000" y="76.5" font-size="13" font-weight="500" text-anchor="middle" style="animation:kInk 14s ease-in-out infinite">Voz: sí</text><rect x="1040" y="57" width="40" height="30" rx="15" stroke-width="1" style="animation:kBg 14s ease-in-out infinite,kLine 14s ease-in-out infinite"/><text x="1060" y="76.5" font-size="13" font-weight="500" text-anchor="middle" style="animation:kInk 14s ease-in-out infinite">Aa</text><rect x="1088" y="57" width="112" height="30" rx="15" stroke-width="1" style="animation:kPillBg 14s ease-in-out infinite,kLine 14s ease-in-out infinite"/><text x="1144" y="76.5" font-size="13" font-weight="500" text-anchor="middle" style="animation:kPillFg 14s ease-in-out infinite">Contraste alto</text>
+    <line x1="776" y1="104" x2="1216" y2="104" stroke-width="1" style="animation:kHair 14s ease-in-out infinite"/>
+    <!-- paso -->
+    <text x="800" y="134" font-size="13" font-weight="500" style="animation:kMuted 14s ease-in-out infinite">Término 1 de 3</text>
+    <circle cx="1150" cy="129" r="7" fill="none" stroke-width="1.5" style="animation:kLine 14s ease-in-out infinite"/><g class="mk"><circle cx="1150" cy="129" r="7" style="animation:kBtn 14s ease-in-out infinite"/><path d="M1145.95 129.18 L1148.92 131.88 L1154.32 125.94" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="animation:kBtnFgS 14s ease-in-out infinite"/></g><circle cx="1168" cy="129" r="7" fill="none" stroke-width="1.5" style="animation:kLine 14s ease-in-out infinite"/><circle cx="1186" cy="129" r="7" fill="none" stroke-width="1.5" style="animation:kLine 14s ease-in-out infinite"/>
+    <rect x="800" y="148" width="128" height="4" rx="2" style="animation:kBar 14s ease-in-out infinite"/><rect x="800" y="148" width="128" height="4" rx="2" class="fill fillc"/><rect x="932" y="148" width="128" height="4" rx="2" style="animation:kBar 14s ease-in-out infinite"/><rect x="1064" y="148" width="128" height="4" rx="2" style="animation:kBar 14s ease-in-out infinite"/>
+    <text x="800" y="186" font-size="24" font-weight="600" style="animation:kInk 14s ease-in-out infinite">Lo que pagas</text>
+    <!-- el contrato dice -->
+    <rect x="800" y="200" width="392" height="66" rx="12" style="animation:kBlock 14s ease-in-out infinite"/>
+    <text x="816" y="220" font-size="12" font-weight="500" style="animation:kMuted 14s ease-in-out infinite">El contrato dice</text>
+    <text x="816" y="240" font-size="14" style="animation:kInk 14s ease-in-out infinite">Cuotas mensuales constantes de 191,57 euros</text>
+    <text x="816" y="257" font-size="14" style="animation:kInk 14s ease-in-out infinite">durante 48 meses. TAE del 7,23 %.</text>
+    <!-- explicado de otra forma -->
+    <rect x="800" y="274" width="392" height="50" rx="12" style="animation:kSoft 14s ease-in-out infinite"/>
+    <text x="816" y="294" font-size="12" font-weight="500" style="animation:kAccent 14s ease-in-out infinite">Explicado de otra forma</text>
+    <text x="816" y="313" font-size="14" style="animation:kInk 14s ease-in-out infinite">Cada mes pagas 191,57 €. Siempre lo mismo.</text>
+    <text x="800" y="350" font-size="15" font-weight="600" style="animation:kInk 14s ease-in-out infinite">Confirmas que pagarás 191,57 € al mes.</text>
+    <!-- botones -->
+    <g class="press"><rect x="800" y="364" width="268" height="48" rx="24" style="animation:kBtn 14s ease-in-out infinite"/>
+    <text x="934" y="393.5" font-size="16" font-weight="600" text-anchor="middle" style="animation:kBtnFg 14s ease-in-out infinite">Confirmo</text></g>
+    <rect x="1080" y="364" width="112" height="48" rx="24" stroke-width="1" style="animation:kBg 14s ease-in-out infinite,kLine 14s ease-in-out infinite"/>
+    <rect x="1096" y="378" width="3" height="20" rx="1.5" class="wv cyc accent" style="animation-delay:0s,0s;animation-name:kWave,kAccent;animation-duration:1.1s,14s;animation-timing-function:ease-in-out,ease-in-out;animation-iteration-count:infinite,infinite"/><rect x="1101" y="378" width="3" height="20" rx="1.5" class="wv cyc accent" style="animation-delay:0.14s,0s;animation-name:kWave,kAccent;animation-duration:1.1s,14s;animation-timing-function:ease-in-out,ease-in-out;animation-iteration-count:infinite,infinite"/><rect x="1106" y="378" width="3" height="20" rx="1.5" class="wv cyc accent" style="animation-delay:0.28s,0s;animation-name:kWave,kAccent;animation-duration:1.1s,14s;animation-timing-function:ease-in-out,ease-in-out;animation-iteration-count:infinite,infinite"/><rect x="1111" y="378" width="3" height="20" rx="1.5" class="wv cyc accent" style="animation-delay:0.42000000000000004s,0s;animation-name:kWave,kAccent;animation-duration:1.1s,14s;animation-timing-function:ease-in-out,ease-in-out;animation-iteration-count:infinite,infinite"/>
+    <text x="1122" y="392.5" font-size="13" font-weight="500" style="animation:kInk 14s ease-in-out infinite">Escuchar</text>
+    <!-- foco de teclado -->
+    <rect x="795" y="359" width="278" height="58" rx="29" fill="none" stroke-width="3" class="f1" opacity="0"/>
+    <rect x="1083" y="52" width="122" height="40" rx="20" fill="none" stroke-width="3" class="f2" opacity="0"/>
+  </g></g>
+</svg>
