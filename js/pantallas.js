@@ -151,10 +151,13 @@
         +'<ol class="steps">'
         +'<li>Abre <strong>NaviLens</strong> en tu móvil.</li>'
         +'<li>Apúntalo hacia esta pantalla. No hace falta enfocar.</li>'
-        +'<li>NaviLens te lo lee en voz alta y abre la firma.</li></ol>'
-        +'<div class="qr" id="qrbox" role="img" aria-label="Código para continuar en el móvil. Se lee con NaviLens."></div>'
+        +'<li>NaviLens te lo lee en voz alta y abre el préstamo en el móvil.</li></ol>'
+        +'<div class="qr navilens"><img src="img/navilens.png" width="660" height="685" alt="Código NaviLens para continuar en el móvil."></div>'
         +'<button type="button" class="secondary inmain" style="margin-top:.8rem" data-act="sendlink">Enviarme el enlace al móvil</button>'
-        +'<p class="note">Demo: este es un QR normal, para escanearlo con cualquier cámara. En la versión real aquí iría el código NaviLens.</p>'; },
+        /* El código NaviLens es fijo: abre la demo. El QR de abajo lleva además lo que ya has confirmado. */
+        +'<details class="qralt"><summary>¿No tienes NaviLens? Usa un QR normal</summary>'
+        +'<p class="note">Se lee con la cámara de cualquier móvil y sigue justo donde lo has dejado.</p>'
+        +'<div class="qr" id="qrbox" role="img" aria-label="Código QR para continuar en el móvil donde lo has dejado."></div></details>'; },
       after:function(){ PA.drawQR(); }
     },
 
