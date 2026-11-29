@@ -29,6 +29,32 @@ Es una web estática: HTML, CSS y JavaScript sin dependencias ni paso de compila
 > [!NOTE]
 > El banco, las cifras y los códigos son ficticios. La app no guarda datos de la persona y la voz usa solo las del dispositivo, así que el texto no sale del equipo.
 
+## Pruébala en el móvil
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+<a href="https://hackthon-accesibilidad-reto-banca-a.vercel.app/"><img src=".github/assets/qr-demo.svg" alt="Código QR que abre la demo en hackthon-accesibilidad-reto-banca-a.vercel.app" width="280"></a>
+
+**Código QR**<br>
+<sub>Se lee con la cámara de cualquier móvil.</sub>
+
+</td>
+<td width="50%" align="center" valign="top">
+
+<!-- CÓDIGO NAVILENS: cuando NaviLens os dé el código de la demo, guardad la imagen en
+     .github/assets/navilens-demo.png y sustituid este bloque por:
+     <img src=".github/assets/navilens-demo.png" alt="Código NaviLens que abre la demo" width="280"> -->
+<br><br><br>
+
+**Código NaviLens**<br>
+<sub>Pendiente. Los códigos NaviLens los genera NaviLens y quedan asociados a su plataforma, así que no se pueden crear desde este repositorio. En cuanto lo tengamos irá aquí, igual que en la pantalla «Sigue en tu móvil» de la app.</sub>
+
+</td>
+</tr>
+</table>
+
 ## El recorrido
 
 <img src=".github/assets/flow.svg" alt="Ocho pasos: preferencias, importe, términos, revisión, resumen, móvil, firma y listo" width="100%">
