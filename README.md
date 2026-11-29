@@ -24,7 +24,8 @@ Prototipo del **reto Banca con NaviLens** del Hackathon de Tecnologías Accesibl
 
 Es una web estática: HTML, CSS y JavaScript sin dependencias ni paso de compilación. Funciona abriendo `index.html` y se despliega tal cual.
 
-**Demo:** <https://hackthon-accesibilidad-reto-banca-a.vercel.app/>  ·  **Declaración de accesibilidad:** <https://hackthon-accesibilidad-reto-banca-a.vercel.app/accesibilidad.html>
+**Demo:** <https://hackthon-accesibilidad-reto-banca-a.vercel.app/>    
+**Declaración de accesibilidad:** <https://hackthon-accesibilidad-reto-banca-a.vercel.app/accesibilidad.html>
 
 > [!NOTE]
 > El banco, las cifras y los códigos son ficticios. La app no guarda datos de la persona y la voz usa solo las del dispositivo, así que el texto no sale del equipo.
