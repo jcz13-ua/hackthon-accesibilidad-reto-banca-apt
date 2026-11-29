@@ -166,10 +166,6 @@ La app está pensada como paso intermedio entre la web de particulares del banco
 
 El logo va en el `<header>` de `index.html` y lo pone el banco con su permiso. El modo de contraste alto no depende del tema, así que sigue funcionando con cualquier marca. Si cambias colores, vuelve a comprobar los contrastes de la tabla.
 
-## Despliegue
-
-Está publicada en Vercel: **<https://hackthon-accesibilidad-reto-banca-a.vercel.app/>**. Vercel (o cualquier hosting estático) la publica tal cual: sin comando de build y sin directorio de salida.
-
 ## Créditos
 
 - Fuente [Libre Franklin](https://github.com/impallari/Libre-Franklin), licencia OFL, incluida en `vendor/fonts`.
