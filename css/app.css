@@ -118,6 +118,10 @@
   .note{font-size:var(--t-md);color:var(--muted);margin:var(--s4) 0 0}
   .qr{background:#fff;border:1px solid var(--hairline);border-radius:var(--r-in);padding:var(--s3);text-align:center;color:#000}
   .qr svg{display:block;width:100%;max-width:12rem;height:auto;margin:0 auto}
+  .qr.navilens{padding:var(--s2)}
+  .qr.navilens img{display:block;width:100%;max-width:16rem;height:auto;margin:0 auto}
+  .qralt{margin-top:var(--s4)}
+  .qralt summary{cursor:pointer;font-weight:500;padding:var(--s2) 0}
   input.code{width:100%;min-height:var(--s14);padding:0 var(--s4);font:inherit;font-size:var(--t-xl);font-weight:600;letter-spacing:.12em;
     border:1px solid var(--line);border-radius:var(--r-in);background:var(--panel);color:var(--fg)}
   body.hc input.code{border-width:2px}

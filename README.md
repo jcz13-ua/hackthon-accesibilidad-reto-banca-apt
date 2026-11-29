@@ -51,7 +51,7 @@ Es una web estática: HTML, CSS y JavaScript sin dependencias ni paso de compila
 | **Términos** | Cada término se lee, se entiende y se confirma con su cifra exacta. Se puede pedir que lo repita o que lo explique de otra forma. |
 | **Revisión** | No se puede firmar con nada pendiente. Si cambias el importe, los términos afectados vuelven a pendiente. |
 | **Resumen** | Lo que recibes, lo que pagas cada mes y el total, más la ficha INE oficial. |
-| **Móvil** | Un QR (en producción, un código NaviLens) o un enlace para seguir en el móvil sin perder la solicitud. |
+| **Móvil** | El código NaviLens, un QR normal que conserva lo que ya has confirmado, o un enlace al móvil. |
 | **Firma** | Con un código de un solo uso, sin dibujar la firma y sin límite de tiempo. |
 | **Listo** | Contrato, resumen claro y ficha INE. El desistimiento de 14 días se puede pedir desde la misma web. |
 
@@ -141,6 +141,8 @@ node -e "const L=require('./js/logica.js'); console.log(L.calc(8000, 7, 48))"
 │   ├── documentos.js     Contrato completo, resumen claro y ficha INE
 │   ├── pantallas.js      Contenido de cada pantalla
 │   └── app.js            Navegación, eventos, voz y arranque
+├── img/
+│   └── navilens.png      Código NaviLens de la pantalla «Sigue en tu móvil»
 └── vendor/
     ├── fonts/            Libre Franklin (OFL)
     └── qrcode.js         qrcode-generator 1.4.4 (MIT)
