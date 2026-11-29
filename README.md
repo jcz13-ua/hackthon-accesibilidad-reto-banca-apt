@@ -88,9 +88,6 @@ Siete términos con doble confirmación eran catorce pulsaciones, demasiadas. Po
 
 **Cómo se ha comprobado.** Revisión automática con axe-core en todas las pantallas, en ordenador y en móvil, con letra estándar, letra grande y contraste alto, sin errores. Recorrido completo con teclado.
 
-> [!IMPORTANT]
-> **Pendiente.** Falta probarla con personas usuarias y con NVDA, JAWS, VoiceOver y TalkBack, y medir el nivel de lectura de todo el texto (la Ley 11/2023 pide no pasar del B2). Si el equipo no tiene voz en español instalada, la lectura sale con otro acento. El detalle está en [`accesibilidad.html`](accesibilidad.html).
-
 ## Ejecutar en local
 
 No hay nada que instalar ni compilar. Sirve la carpeta raíz con cualquier servidor estático:
