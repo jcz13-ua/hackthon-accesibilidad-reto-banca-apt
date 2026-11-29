@@ -10,6 +10,8 @@
 [![axe-core](https://img.shields.io/badge/axe--core-0_errores-0a5fd6?style=flat-square&labelColor=212121)](accesibilidad.html)
 [![Sin build](https://img.shields.io/badge/HTML_·_CSS_·_JS-sin_build-5c5c5c?style=flat-square&labelColor=212121)](#ejecutar-en-local)
 
+<a href="https://hackthon-accesibilidad-reto-banca-a.vercel.app/"><img src="https://img.shields.io/badge/Probar_la_demo-hackthon--accesibilidad--reto--banca--a.vercel.app-006dff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=212121" alt="Probar la demo en Vercel"></a>
+
 **[Qué es](#qué-es)** · **[Recorrido](#el-recorrido)** · **[Accesibilidad](#accesibilidad)** · **[Ejecutar](#ejecutar-en-local)** · **[Estructura](#estructura)** · **[Tu marca](#vestirla-con-otra-marca)**
 
 </div>
@@ -21,6 +23,8 @@
 Prototipo del **reto Banca con NaviLens** del Hackathon de Tecnologías Accesibles e Inclusivas. Una persona puede contratar un préstamo personal sola, de la primera pantalla a la firma, usando lector de pantalla, letra grande, voz o contraste alto. Antes de firmar confirma uno a uno los **siete términos obligatorios** del contrato, cada uno con su explicación en lenguaje claro y un ejemplo en euros.
 
 Es una web estática: HTML, CSS y JavaScript sin dependencias ni paso de compilación. Funciona abriendo `index.html` y se despliega tal cual.
+
+**Demo:** <https://hackthon-accesibilidad-reto-banca-a.vercel.app/>  ·  **Declaración de accesibilidad:** <https://hackthon-accesibilidad-reto-banca-a.vercel.app/accesibilidad.html>
 
 > [!NOTE]
 > El banco, las cifras y los códigos son ficticios. La app no guarda datos de la persona y la voz usa solo las del dispositivo, así que el texto no sale del equipo.
@@ -151,7 +155,7 @@ El logo va en el `<header>` de `index.html` y lo pone el banco con su permiso. E
 
 ## Despliegue
 
-Vercel (o cualquier hosting estático) la publica tal cual: sin comando de build y sin directorio de salida.
+Está publicada en Vercel: **<https://hackthon-accesibilidad-reto-banca-a.vercel.app/>**. Vercel (o cualquier hosting estático) la publica tal cual: sin comando de build y sin directorio de salida.
 
 ## Créditos
 
