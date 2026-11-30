@@ -267,6 +267,8 @@
     var on=!document.body.classList.contains('hc'); S.hc=on; S.hcOff=!on; applyPrefs(); syncPerfil(); render(false);
     msg.textContent=on?'Contraste alto activado.':'Contraste alto desactivado.'; });
   window.addEventListener('resize',fitBar);
+  /* Un aviso largo en el pie (p. ej. "no hay voz en español") con letra grande ocupaba media pantalla: se recalcula al cambiar el texto. */
+  try{ new MutationObserver(fitBar).observe(msg,{childList:true,characterData:true,subtree:true}); }catch(e){}
 
   /* ---------- arranque ---------- */
   autoTheme();

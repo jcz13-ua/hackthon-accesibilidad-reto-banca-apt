@@ -168,8 +168,8 @@
   .textbtn{display:block;margin:var(--s4) auto 0;min-height:var(--s12);padding:0 var(--s3);background:none;border:0;border-radius:8px;
     color:var(--accent);font:inherit;font-size:var(--t-md);font-weight:500;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
   body.hc .textbtn{color:var(--fg)}
-  a.secondary{display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 var(--s5);text-align:center}
-  .docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:var(--s3);margin:var(--s4) 0 0}
+  a.secondary{position:relative;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 var(--s5);text-align:center}
+  .docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:var(--s3);margin:var(--s4) 0 0}
   .primary:not(:disabled):active,.secondary:not(:disabled):active,.sq:not(:disabled):active{transform:scale(.98)}
   .primary:disabled,.secondary:disabled{opacity:.4;cursor:default}
   .bar .primary{margin:0}
