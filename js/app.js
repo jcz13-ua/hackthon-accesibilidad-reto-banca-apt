@@ -76,7 +76,8 @@
   }
   function refreshNext(){ var sc=SCREENS[S.step]; nextB.disabled = sc.canNext ? !sc.canNext() : false; }
   function go(step){ S.step=step; render(); }
-  function focusAsk(){ var a=$('ask'); if(a){ a.focus({preventScroll:true}); } }
+  /* subir: la pregunta pasa a lo alto de la pantalla, con sus botones debajo (con letra grande quedaba fuera de la vista). */
+  function focusAsk(subir){ var a=$('ask'); if(a){ a.focus({preventScroll:true}); if(subir) a.scrollIntoView({block:'start'}); } }
 
   function goNext(){
     if(S.step==='fin'||S.step==='desistido'){ reset(); return; }
@@ -217,7 +218,7 @@
       var elegido=main.querySelector('[data-act=pref][data-v="'+v+'"]'); if(elegido) elegido.focus({preventScroll:true});
       anunciar('Has elegido '+PA.perfil().nombre+'. Cuando te guste, pulsa Empezar.'); }
     else if(a==='imp'){ S.imp=Math.min(PA.IMP_MAX,Math.max(PA.IMP_MIN,S.imp+parseInt(t.getAttribute('data-d'),10))); PA.updateImporte(); trasCambio(''); }
-    else if(a==='yes'){ L=PA.terms(); id=L[S.ti].id; PA.logica.entender(S.st,id); addLog(id,'comprension','Sí'); S.phase='a'; render(false); focusAsk();
+    else if(a==='yes'){ L=PA.terms(); id=L[S.ti].id; PA.logica.entender(S.st,id); addLog(id,'comprension','Sí'); S.phase='a'; render(false); focusAsk(true);
       anunciar('Entendido. '+L[S.ti].ac.replace(/ €/g,' euros').replace(/ %/g,' por ciento')+' Pulsa Confirmo o Volver.'); }
     else if(a==='repeat'){ L=PA.terms(); term=L[S.ti]; id=term.id; S.rep[id]=(S.rep[id]||0)+1; addLog(id,'comprension','Léemelo otra vez');
       $('fb').textContent='Te lo repito: '+term.cl; if(hablaOK()) speak(term.nombre+'. '+term.cl); }

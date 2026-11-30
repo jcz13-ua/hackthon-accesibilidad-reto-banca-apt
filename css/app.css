@@ -165,6 +165,7 @@
   /* Acción de menos peso dentro de una pantalla (cambiar de modo): texto subrayado, área táctil completa */
   /* Los controles del contenido no quedan debajo de la barra fija al desplazarse hasta ellos (--barh lo pone fitBar) */
   main :is(button,a,input,summary,label,[tabindex]){scroll-margin-bottom:var(--barh,0px)}
+  #ask{scroll-margin-top:var(--s4)}
   .textbtn{display:block;margin:var(--s4) auto 0;min-height:var(--s12);padding:0 var(--s3);background:none;border:0;border-radius:8px;
     color:var(--accent);font:inherit;font-size:var(--t-md);font-weight:500;text-decoration:underline;text-underline-offset:.2em;cursor:pointer}
   body.hc .textbtn{color:var(--fg)}
